@@ -207,11 +207,11 @@ export default App
 ~~~
 ## OUTPUT
 
-![alt text](<Screenshot 2026-12-03 191617.png>)
+<img width="1917" height="971" alt="Screenshot 2026-12-03 191558" src="https://github.com/user-attachments/assets/01a68973-46d1-4650-8ea9-424a0427f2b5" />
 
-![alt text](<Screenshot 2026-12-03 191520.png>)
+<img width="1917" height="970" alt="Screenshot 2026-12-03 191617" src="https://github.com/user-attachments/assets/33da0b0a-2057-4065-b053-1a55d1f2c52a" />
 
-![alt text](<Screenshot 2026-12-03 191558.png>)
+<img width="1913" height="973" alt="Screenshot 2026-12-03 191520" src="https://github.com/user-attachments/assets/dba58dee-6261-4fc5-bafc-06a310e6f58d" />
 
 ## RESULT
 The program for creating Image Carousel using React is executed successfully.
