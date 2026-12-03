@@ -1,0 +1,65 @@
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 35px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.container p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.carousel-image {
+  width: 600px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.arrow {
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  background-color: #555;
+}
+
+.dots {
+  margin-top: 25px;
+}
+
+.dots span {
+  font-size: 22px;
+  margin: 8px;
+  color: #bbb;
+  cursor: pointer;
+}
+
+.dots .active {
+  color: #222;
+}
+
+.counter {
+  margin-top: 15px;
+  font-size: 14px;
+}
